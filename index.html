@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNBOX — Legal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0D1128;
+      color: #FFFFFF;
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container { text-align: center; max-width: 480px; width: 100%; }
+    .logo {
+      font-size: 44px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      background: linear-gradient(135deg, #7C4DFF, #4A90D9);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+    .tagline { color: #8891A5; font-size: 14px; margin-bottom: 48px; }
+    .links { display: flex; flex-direction: column; gap: 16px; }
+    .card {
+      display: block;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 18px;
+      padding: 22px 24px;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: border-color .2s, transform .2s;
+    }
+    .card:hover { border-color: #7C4DFF; transform: translateY(-2px); }
+    .card span { display: block; color: #8891A5; font-weight: 400; font-size: 13px; margin-top: 6px; }
+    footer { margin-top: 48px; color: #8891A5; font-size: 12px; }
+    footer a { color: #7C4DFF; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">UNBOX</div>
+    <p class="tagline">Escapa de tus hábitos. Un bloque de tiempo a la vez.</p>
+    <div class="links">
+      <a class="card" href="terms.html">
+        Términos y Condiciones
+        <span>Las reglas de uso de UNBOX</span>
+      </a>
+      <a class="card" href="privacy.html">
+        Política de Privacidad
+        <span>Qué datos usamos y cómo los protegemos</span>
+      </a>
+    </div>
+    <footer>¿Dudas? Escríbenos a <a href="mailto:soporte@unboxapp.co">soporte@unboxapp.co</a></footer>
+  </div>
+</body>
+</html>
